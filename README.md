@@ -4,7 +4,7 @@
 
 ### `Software Engineer`
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=4000&color=6E40FF&center=true&vCenter=true&width=600&lines=Arise.;Building+Modern+Systems.;Full+Stack+Engineer.;Leveling+Up+Through+Code." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=4000&color=6E40FF&center=true&vCenter=true&width=600&lines=Arise.;Shipping+Onchain+Payments.;Guarding+Wallets+with+AI.;Full+Stack+%2B+Smart+Contracts." />
 
 </div>
 
