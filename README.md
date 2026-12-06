@@ -16,11 +16,12 @@
 name: Xyrelix
 role: Software Engineer
 
-specialization:
-  - Full Stack Development
-  - Scalable Applications
-  - Modern UI Engineering
-  - Backend Architecture
+building:
+  - Onchain payments: USDC invoicing on Arc, remittances on Stellar
+  - Wallet security: AI agent that watches EVM wallets for risky approvals
+  - Community finance: rotating savings circles (ajo) onchain
+
+shipped_on: [Ethereum, Base, Arc, Stellar, Celo, Reactive Network, Aevum]
 
 currently_learning:
   - Advanced System Design
@@ -28,6 +29,19 @@ currently_learning:
 
 status: "Grinding silently ⚡"
 ```
+
+---
+
+## `FEATURED PROJECTS`
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Tutela**](https://github.com/Xyrelix/Tutela) · [live](https://tutela-guard.vercel.app) | AI agent that monitors EVM wallets in real time, flags risky token approvals and alerts you on Telegram | TypeScript, Gemini, Alchemy |
+| [**Settla**](https://github.com/Xyrelix/Settla) · [live](https://settla-seven.vercel.app) | Non-custodial USDC invoicing for small businesses on Arc mainnet | TypeScript, Arc |
+| [**TrustCircle**](https://github.com/Xyrelix/trustcircle) · [live](https://trustcircle-brown.vercel.app) | Rotating savings circles (ajo) with gasless contributions on QDay Aevum | TypeScript, Solidity |
+| [**Amana**](https://github.com/Xyrelix/Amana) · [live](https://amana-prop-pay.vercel.app) | Remittance protocol on Stellar | TypeScript, Stellar |
+| [**ShieldPass**](https://github.com/Xyrelix/ShieldPass) · [live](https://shieldpass-zeta.vercel.app) | Private compliance checks for cross-border payments | TypeScript |
+| [**GapSnap**](https://github.com/Xyrelix/gapsnap) | Cross-chain price-gap arbitrage on Reactive Network | Solidity |
 
 ---
 
@@ -40,6 +54,7 @@ status: "Grinding silently ⚡"
 ![NodeJS](https://img.shields.io/badge/Node.js-0D1117?style=flat-square\&logo=node.js\&logoColor=339933)
 ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square\&logo=python\&logoColor=FFD43B)
 ![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square\&logo=openjdk\&logoColor=ED8B00)
+![Solidity](https://img.shields.io/badge/Solidity-0D1117?style=flat-square\&logo=solidity\&logoColor=white)
 
 ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square\&logo=html5\&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square\&logo=css3\&logoColor=1572B6)
@@ -56,19 +71,10 @@ status: "Grinding silently ⚡"
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Xyrelix&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6E40FF&icon_color=6E40FF"/>
+<img src="profile-summary-card-output/tokyonight/0-profile-details.svg"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xyrelix&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6E40FF"/>
-
-</div>
-
----
-
-## `ACTIVITY GRAPH`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Xyrelix&bg_color=0D1117&color=6E40FF&line=6E40FF&point=FFFFFF&hide_border=true"/>
+<img height="170em" src="profile-summary-card-output/tokyonight/3-stats.svg"/>
+<img height="170em" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
 
 </div>
 
