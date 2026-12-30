@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=18&duration=3200&pause=900&color=3FB6FF&center=true&vCenter=true&width=640&lines=%5BSYSTEM%5D+Quest%3A+Ship+onchain+payments.;%5BSYSTEM%5D+Quest%3A+Guard+wallets+with+AI.;%5BSYSTEM%5D+Level+up+in+progress...;Arise." />
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/status-light.svg"><img src="assets/status.svg" width="100%" alt="STATUS: Xyrelix, Shadow Engineer, Wallet Guardian. Dungeons cleared: Ethereum, Base, Arc, Stellar, Celo, Reactive, Aevum"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/status-light.svg"><img src="assets/status.svg" width="100%" alt="STATUS: Xyrelix, Shadow Engineer, Wallet Guardian. Dungeons cleared: Ethereum, Base, Arc, Stellar, Celo, Reactive, Aevum, Gno.land"/></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/sec-shadow-army-light.svg"><img src="assets/sec-shadow-army.svg" width="100%" alt="SHADOW ARMY"/></picture>
 
