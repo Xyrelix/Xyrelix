@@ -15,6 +15,7 @@
 | Shadow | Ability | Grade |
 |---|---|---|
 | [**Tutela**](https://github.com/Xyrelix/Tutela) · [summon](https://tutela-guard.vercel.app) | AI agent that monitors EVM wallets in real time, flags risky token approvals and alerts you on Telegram with a one-tap revoke. Guardian mode adds enclave-sent alerts through Terminal 3 | `Marshal` · TypeScript, Gemini, Alchemy, Terminal 3 |
+| [**Strongroom**](https://github.com/Xyrelix/Strongroom) · [summon](https://strongroom-three.vercel.app) | Multisig treasuries for Gno.land: k-of-n safes with timelocks, allowances and realm governance, live on the Onyx testnet | `Elite` · Gno, TypeScript |
 | [**Settla**](https://github.com/Xyrelix/Settla) · [summon](https://settla-seven.vercel.app) | Non-custodial USDC invoicing for small businesses on Arc mainnet | `Elite` · TypeScript, Arc |
 | [**TrustCircle**](https://github.com/Xyrelix/trustcircle) · [summon](https://trustcircle-brown.vercel.app) | Rotating savings circles (ajo) with gasless contributions on QDay Aevum | `Elite` · TypeScript, Solidity |
 | [**Amana**](https://github.com/Xyrelix/Amana) · [summon](https://amana-prop-pay.vercel.app) | Remittance protocol on Stellar | `Knight` · TypeScript, Stellar |
